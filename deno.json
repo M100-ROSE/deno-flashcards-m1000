@@ -1,0 +1,17 @@
+{
+  "name": "deno-flashcards-m1000",
+  "version": "0.1.0",
+  "tasks": {
+    "start": "deno run -A main.ts",
+    "dev": "deno run -A --watch main.ts",
+    "test": "deno test -A",
+    "build": "deno check main.ts tests/"
+  },
+  "imports": {
+    "@fresh/core": "jsr:@fresh/core@^2.3.3",
+    "@/": "./"
+  },
+  "fmt": {
+    "lineWidth": 100
+  }
+}
